@@ -63,7 +63,7 @@ Bubblesort işlemi sonucu oluşan liste = {sonuc_b_liste}
 Adım sayısı = {adim_b}
 Geçen süre = {sure_b:.6f} saniye\n
 
-Selectionsort işlemi sonucu oluşan liste = {sonuc_s_liste}
+Selectionsort işlemi sonucu oluşan listeler = {sonuc_s_liste}
 Adım sayısı = {adim_s}
 Geçen süre = {sure_s:.6f} saniye
 
