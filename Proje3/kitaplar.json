@@ -1,0 +1,32 @@
+[
+    {
+        "ad": "Nutuk",
+        "yazar": "Mustafa Kemal Atatürk",
+        "durum": "Rafta"
+    },
+    {
+        "ad": "Sherlock Holmes",
+        "yazar": "Sir Arthur Conan Doyle",
+        "durum": "Rafta"
+    },
+    {
+        "ad": "Suç ve Ceza",
+        "yazar": "Dostoyevski",
+        "durum": "Rafta"
+    },
+    {
+        "ad": "Sefiller",
+        "yazar": "Victor Hugo",
+        "durum": "Rafta"
+    },
+    {
+        "ad": "İlahi Komedya",
+        "yazar": "Dante",
+        "durum": "Rafta"
+    },
+    {
+        "ad": "Seker Portakalı",
+        "yazar": "Jose Mauro de Vanconcelas",
+        "durum": "Rafta"
+    }
+]
