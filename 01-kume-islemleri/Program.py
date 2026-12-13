@@ -1,9 +1,12 @@
 import json
 from datetime import datetime
+import os
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
 
 
 def dosya_oku_ve_cevir():
-    with open("Sayilar.json","r",encoding="utf-8")as file:
+    with open(os.path.join(KLASOR, "Sayilar.json"),"r",encoding="utf-8")as file:
         sayi = json.load(file)
 
     kume1 = set(sayi["liste1"])
@@ -48,6 +51,6 @@ def baslat():
     tum_sonuclar["kesisim_sonucu"] = kesisim_yap(kume1, kume2)
     tum_sonuclar["fark_sonucu"] = fark_yap(kume1, kume2)
 
-    kaydet("sonuclar.json", tum_sonuclar)
+    kaydet(os.path.join(KLASOR, "sonuclar.json"), tum_sonuclar)
 
 baslat() 

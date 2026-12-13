@@ -47,10 +47,10 @@ def menu():
 
             cevap = socket.recv_json()
 
-            if cevap["durum"] == "Başarili":
+            if cevap.get("durum") == "Başarılı":
                 print(f"Sonuc: {cevap['mesaj']}")
 
-            elif cevap["durum"] == "Bulundu":
+            elif cevap.get("durum") == "Bulundu":
                 print(f"Kitap: {cevap['veri']}")
 
             else:

@@ -2,18 +2,21 @@ import zmq
 import json
 import os
 
+KLASOR = os.path.dirname(os.path.abspath(__file__))
+DOSYA = os.path.join(KLASOR, "kitaplar.json")
+
 def kitaplari_yukle():
-    if not os.path.exists("kitaplar.json"):
+    if not os.path.exists(DOSYA):
         return []
 
-    with open("kitaplar.json", "r", encoding="utf-8") as file:
+    with open(DOSYA, "r", encoding="utf-8") as file:
         try:
             return json.load(file)
         except json.JSONDecodeError:
             return []
 
 def kitaplari_kaydet(liste):
-    with open("kitaplar.json", "w", encoding="utf-8") as file:
+    with open(DOSYA, "w", encoding="utf-8") as file:
         json.dump(liste, file, ensure_ascii=False, indent=4)
 
 
@@ -22,7 +25,7 @@ def sunucuyu_baslat():
     socket = yonetici.socket(zmq.REP)
     socket.bind("tcp://*:5555") 
 
-    print("Sunucuçalişiyor, istek bekleniyor...")
+    print("Sunucu çalışıyor, istek bekleniyor...")
 
     while True:
         mesaj = socket.recv_json()
@@ -88,7 +91,7 @@ def sunucuyu_baslat():
                     if kitap["durum"] == "Ödünç Verildi":
                         kitap["durum"] = "Rafta"
                         islem_yapildi = True
-                        cevap = {"durum": "Başarili", "mesaj": "Kitap iade alindi."}
+                        cevap = {"durum": "Başarılı", "mesaj": "Kitap iade alındı."}
                     else:
                         cevap = {"durum": "Hata", "mesaj": "Bu kitap zaten kütüphanede (Rafta)!"}
                     break

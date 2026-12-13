@@ -20,7 +20,7 @@ class UcusUygulamasi(QMainWindow):
     def __init__(self):
         super().__init__()
 
-        uic.loadUi('tasarim.ui', self)
+        uic.loadUi(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'tasarim.ui'), self)
 
         self.layout = QVBoxLayout()
         self.widget_grafik.setLayout(self.layout)

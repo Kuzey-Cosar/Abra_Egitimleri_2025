@@ -1,0 +1,5 @@
+pyzmq
+flask
+requests
+PyQt5
+matplotlib

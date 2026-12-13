@@ -1,7 +1,10 @@
 import time
+import os
+
+KLASOR = os.path.dirname(os.path.abspath(__file__))
 
 def dosya_oku():
-    with open("sayilar.txt","r",encoding="utf-8")as file:
+    with open(os.path.join(KLASOR, "sayilar.txt"),"r",encoding="utf-8")as file:
         liste = file.read()
 
     sayi_listesi = [int(x.strip()) for x in liste.split(",")]
@@ -69,7 +72,7 @@ Geçen süre = {sure_s:.6f} saniye
 
 """
 
-    with open("Sonuclar.txt","w",encoding="utf-8")as file:
+    with open(os.path.join(KLASOR, "Sonuclar.txt"),"w",encoding="utf-8")as file:
         file.write(kaydet)
 
 
