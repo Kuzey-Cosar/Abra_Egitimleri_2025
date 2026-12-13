@@ -1,0 +1,13 @@
+
+İşleme alınan asıl liste = [54, 5, 35, 78, 12, 96, 32, 3, 29, 157, 2, 256, 46]
+
+
+Bubblesort işlemi sonucu oluşan liste = [2, 3, 5, 12, 29, 32, 35, 46, 54, 78, 96, 157, 256]
+Adım sayısı = 78
+Geçen süre = 0.000010 saniye
+
+
+Selectionsort işlemi sonucu oluşan liste = [2, 3, 5, 12, 29, 32, 35, 46, 54, 78, 96, 157, 256]
+Adım sayısı = 78
+Geçen süre = 0.000007 saniye
+
